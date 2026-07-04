@@ -1,0 +1,6 @@
+{
+  "name": "ClaudeChat",
+  "tree": {
+    "$path": "plugin"
+  }
+}
